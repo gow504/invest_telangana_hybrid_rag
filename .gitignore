@@ -1,0 +1,14 @@
+.env
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.streamlit/
+vectorstore/*
+!vectorstore/.gitkeep
+logs/*
+!logs/.gitkeep
+data/uploads/*
+!data/uploads/.gitkeep
+.DS_Store
